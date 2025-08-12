@@ -487,6 +487,8 @@
                             <button class="btn btn-warning" onclick="pauseFlow('telegram')">
                                 ⏸️ Pausar
                             </button>
+                            <button class="btn btn-primary" onclick="openTelegramChat()">
+                               ➿  Abrir Chat Telegram                            </button>
                         </div>
                         <div class="webhook-url">
                             Bot ID: 7520037901 | Token: AAEuQjlk3wC...
@@ -644,6 +646,11 @@
         function pauseFlow(type) {
             const flowName = type === 'web' ? 'Formulario Web' : 'Bot Telegram';
             addLogEntry('warning', `${flowName} pausado`, 'Flujo desactivado temporalmente');
+        }
+
+        function openTelegramChat() {
+            window.open('https://web.telegram.org/a/#7520037901', '_blank');
+            addLogEntry('success', 'Chat de Telegram abierto', 'Redirigiendo a Bot de Telegram');
         }
 
         function viewBotCommands() {
